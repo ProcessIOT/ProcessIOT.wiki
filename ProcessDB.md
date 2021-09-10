@@ -24,39 +24,44 @@
 
       针对不同行业不同类型的企业，实时数据库的数据来源方式也各不相同。总的来说数据的主要来源有DCS控制系统、由组态软件+PLC建立的控制系统、数据采集系统（ProcessGateway采集系统）、ProcessDB实时数据库、直接连接硬件设备和通过人机界面人工录入的数据。根据采集的方式方法可以分为：支持OPC协议的标准OPC方式、支持串口通信的串口通讯方式、支持MODBUS协议的标准MODBUS通信方式、通过ODBC协议的ODBC通信方式、通过API编写的专有通信方式、通过编写设备的专有协议驱动方式等等。
 
-**安装ProcessDB**
+* **安装ProcessDB**
 
-  1.首先双击打开ProcessDB安装程序，点击I Agree
+      1.首先双击打开ProcessDB安装程序，点击I Agree
+      2.依次点击Next，默认安装开始菜单的快捷方式，点击Next
+      3.通过Browse选择安装文件存放目录，一般安装在D盘，点击Next
+      4.选择数据库实例instance01安装位置，如D盘，端口默认，点击Install
+      5.等待安装过程结束
+      6.若要安装多实例，重复步骤1-5，在步骤4修改实例名称
+      注意：安装过程中，360安全卫士或者其它杀毒软件弹出提示，均选“允许程序的所有操作”
 
-           2.依次点击Next，默认安装开始菜单的快捷方式，点击Next
+* **excel插件**
 
-                          
+      ProcessDB与Excel软件紧密结合，同时融合了Excel对表格类型数据的强大处理能力和ProcessDB数据库对大容量数据处理的优势。
+      1.点击NativeAddin.reg安装Excel插件
+      2.打开excel-开发工具-com加载项，加载ProcessDB Addin
+      3.点击ProcessDB选项框，选中实时库（RealTimeDB Database）的连接实时库（Connect DB）
+      4.在弹出的服务器连接管理器点击登录，在用户登录界面输入用户名和密码，点击确认
+      5.选中实时库（RealTimeDB Database）的下载点（Download Tag）,在Tag下载选项里点击全选箭头，确定
+      6.下载完成后，提示Tags were downloaded
+      7.选中实时库（RealTimeDB Database）的上传点（Upload Tag）,在Tag上传选项里选中模式，可以批量创建、修改或删除点
 
- 
+* **申请和使用注册码**
 
-           3.通过Browse选择安装文件存放目录，一般安装在D盘，点击Next
+      ProcessDB未注册前，只有三个月的使用权限
+      ProcessDB的注册方式如下
+      1.联系销售sales@realdata.cn邮箱获取ProcessDB的注册码
+      2.打开ProcessDB控制台，在菜单栏找到帮助-注册，发送开始时间、期限、点数、用户信息到邮箱获取注册码
+      3.将注册码输入到注册码一栏，点击注册
 
-                          
+* **卸载ProcessDB**
 
- 
+      1.右键ProcessDBConsole桌面快捷方式，打开文件所在位置
+        双击uninstall.exe程序
+      2.首先卸载实例，选中实例名，点击Uninstall 
+      3.等待数据库实例卸载完成，点击Close
+      4.若数据库安装了多实例，重复步骤123。实例卸载完毕后，再次双击uninstall.exe程序
+      5.在菜单栏选择卸载ProcessDB,点击Uninstall
+      6.等待ProcessDB卸载完成后，点击Close关闭卸载界面
 
-           4.选择数据库实例instance01安装位置，如D盘，端口默认，点击Install
 
-                 
-
- 
-
-           5.等待安装过程结束
-
-                          
-
- 
-
-           6.若要安装多实例，重复步骤1-5，在步骤4修改实例名称
-
- 
-
-  
-
-           注意：安装过程中，360安全卫士或者其它杀毒软件弹出提示，均选“允许程序的所有操作”
 
