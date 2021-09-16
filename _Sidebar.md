@@ -5,7 +5,7 @@
     * [安装](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [使用](http://onevcat.github.io/Kingfisher/)
     * [链接](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [数据库](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [数据库](https://ProcessIOT/ProcessIOT/wiki/ProcessDB)
         * [库](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [表](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [测点](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
