@@ -1,6 +1,6 @@
 ## ProcessDB实时数据库
 
-* [介绍]https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB/Getting-Started-with-Kingfisher)
+* [介绍]https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)
     * [概述](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB/Installation-Guide)
     * [安装](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB/Cheat-Sheet)
 * [使用](http://onevcat.github.io/Kingfisher/)
