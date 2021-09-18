@@ -14,7 +14,10 @@
     * [测点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E6%B5%8B%E7%82%B9)
     * [导入导出和同步数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%AF%BC%E5%85%A5%E5%AF%BC%E5%87%BA%E5%92%8C%E5%90%8C%E6%AD%A5%E6%95%B0%E6%8D%AE%E5%BA%93)
 * [安全管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86)
-
+    * [用户](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%94%A8%E6%88%B7)
+    * [角色](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%A7%92%E8%89%B2)
+    * [黑白名单](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E9%BB%91%E7%99%BD%E5%90%8D%E5%8D%95)
+    * [命令管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%91%BD%E4%BB%A4%E7%AE%A1%E7%90%86)
 
     * [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)
         * [库](https://github.com/ProcessIOT/ProcessIOT/wiki/Cheat-Sheet)
