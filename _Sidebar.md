@@ -1,8 +1,12 @@
 ## ProcessDB实时数据库
 
 * [介绍](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#processdb)
-    * [概述](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB/Installation-Guide)
-    * [安装](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB/Cheat-Sheet)
+    * [概述](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#processdb%E6%A6%82%E8%BF%B0)
+    * [系统特点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E7%89%B9%E7%82%B9)
+    * [安装](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%AE%89%E8%A3%85processdb)
+    * [excel插件](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#excel%E6%8F%92%E4%BB%B6)
+    * [申请和使用注册码](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%94%B3%E8%AF%B7%E5%92%8C%E4%BD%BF%E7%94%A8%E6%B3%A8%E5%86%8C%E7%A0%81)
+    * [卸载](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8D%B8%E8%BD%BDprocessdb)
 * [使用](http://onevcat.github.io/Kingfisher/)
     * [链接](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)
