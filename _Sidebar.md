@@ -7,7 +7,14 @@
     * [excel插件](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#excel%E6%8F%92%E4%BB%B6)
     * [申请和使用注册码](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%94%B3%E8%AF%B7%E5%92%8C%E4%BD%BF%E7%94%A8%E6%B3%A8%E5%86%8C%E7%A0%81)
     * [卸载](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8D%B8%E8%BD%BDprocessdb)
-* [使用](http://onevcat.github.io/Kingfisher/)
+* [链接ProcessDB](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E9%93%BE%E6%8E%A5processdb)
+* [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E6%95%B0%E6%8D%AE%E5%BA%93)
+    * [库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%BA%93)
+    * [表](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%A1%A8)
+    * [测点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E6%B5%8B%E7%82%B9)
+
+
+
     * [链接](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)
         * [库](https://github.com/ProcessIOT/ProcessIOT/wiki/Cheat-Sheet)
