@@ -28,9 +28,18 @@
     * [自定义任务](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1)
     * [系统定时任务](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1)
     * [待处理任务](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%BE%85%E5%A4%84%E7%90%86%E4%BB%BB%E5%8A%A1)
+* [可靠性管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8F%AF%E9%9D%A0%E6%80%A7%E7%AE%A1%E7%90%86)
+    * [双机热备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8F%8C%E6%9C%BA%E7%83%AD%E5%A4%87)
+    * [集群](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E9%9B%86%E7%BE%A4)
+* [告警管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%91%8A%E8%AD%A6%E7%AE%A1%E7%90%86)
+* [在线用户](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%9C%A8%E7%BA%BF%E7%94%A8%E6%88%B7)
+* [工作线程](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%B7%A5%E4%BD%9C%E7%BA%BF%E7%A8%8B)
+* [系统配置](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE)
+* [双机热备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8F%8C%E6%9C%BA%E7%83%AD%E5%A4%87-1)
+* [CMD命令](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#cmd%E5%91%BD%E4%BB%A4)
 
 
-    * [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)
+    * [数据库](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB)*
         * [库](https://github.com/ProcessIOT/ProcessIOT/wiki/Cheat-Sheet)
         * [表](https://github.com/ProcessIOT/ProcessIOT/wiki/Cheat-Sheet)
         * [测点](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
