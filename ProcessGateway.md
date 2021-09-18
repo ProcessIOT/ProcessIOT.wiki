@@ -82,6 +82,8 @@
 1  
 [gogogo](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway/Cheat-Sheet)  gogogo
 
+[[my internal link|internal-ref]]
+
 1  
 1  
 1  
