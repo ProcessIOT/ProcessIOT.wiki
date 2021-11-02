@@ -60,3 +60,6 @@
     * [采集通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E9%80%9A%E9%81%93)
     * [采集设备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E8%AE%BE%E5%A4%87)
     * [采集点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E7%82%B9)
+
+## 联系我们
+* [联系我们](https://github.com/ProcessIOT/ProcessIOT/wiki)
