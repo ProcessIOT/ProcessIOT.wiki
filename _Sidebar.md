@@ -37,6 +37,8 @@
 * [系统配置](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE)
 * [双机热备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8F%8C%E6%9C%BA%E7%83%AD%E5%A4%87-1)
 * [CMD命令](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#cmd%E5%91%BD%E4%BB%A4)
+        * [OPC通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#opc%E9%80%9A%E9%81%93)
+        * [SERIAL通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#serial%E9%80%9A%E9%81%93)
 ## ProcessGateway数据采集网关
 
 * [介绍](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E4%BB%8B%E7%BB%8D)
