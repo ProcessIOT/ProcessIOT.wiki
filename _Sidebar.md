@@ -57,6 +57,10 @@
 * [目标服务器](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E7%9B%AE%E6%A0%87%E6%9C%8D%E5%8A%A1%E5%99%A8)
     * [ProcessDB](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#processdb)
     * [ProcessCloud](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#processcloud)
+* [采集对象](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E5%AF%B9%E8%B1%A1)
+    * [采集通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E9%80%9A%E9%81%93)
+    * [采集设备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E8%AE%BE%E5%A4%87)
+    * [采集点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E7%82%B9)
 
 
 
