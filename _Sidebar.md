@@ -24,8 +24,6 @@
 * [还原点管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%BF%98%E5%8E%9F%E7%82%B9%E7%AE%A1%E7%90%86)
     * [元数据还原点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%85%83%E6%95%B0%E6%8D%AE%E8%BF%98%E5%8E%9F%E7%82%B9)
     * [历史数据还原点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8E%86%E5%8F%B2%E6%95%B0%E6%8D%AE%E8%BF%98%E5%8E%9F%E7%82%B9)
-        * [OPC通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#opc%E9%80%9A%E9%81%93)
-        * [SERIAL通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#serial%E9%80%9A%E9%81%93)
 * [计划任务管理](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%AE%A1%E5%88%92%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86)
     * [自定义任务](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1)
     * [系统定时任务](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1)
@@ -39,9 +37,7 @@
 * [系统配置](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE)
 * [双机热备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#%E5%8F%8C%E6%9C%BA%E7%83%AD%E5%A4%87-1)
 * [CMD命令](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessDB#cmd%E5%91%BD%E4%BB%A4)
-
 ## ProcessGateway数据采集网关
-
 * [介绍](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E4%BB%8B%E7%BB%8D)
     * [概述](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E6%A6%82%E8%BF%B0)
     * [产品特性](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E4%BA%A7%E5%93%81%E7%89%B9%E6%80%A7)
@@ -64,23 +60,3 @@
     * [采集通道](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E9%80%9A%E9%81%93)
     * [采集设备](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E8%AE%BE%E5%A4%87)
     * [采集点](https://github.com/ProcessIOT/ProcessIOT/wiki/ProcessGateway#%E9%87%87%E9%9B%86%E7%82%B9)
-
-
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
